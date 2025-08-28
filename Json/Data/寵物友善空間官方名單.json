@@ -1,0 +1,92 @@
+{
+  "data": [
+    {
+      "縣市": "台北市",
+      "網址": "https://docs.google.com/spreadsheets/d/1umA-JagjuGRYEUXYD5QOzwRzKZA9RvopZzDc-dyN8IA/edit?gid=1532277829#gid=1532277829"
+    },
+    {
+      "縣市": "新北市",
+      "網址": "https://www.ahiqo.ntpc.gov.tw/#/Search/%E5%AF%B5%E7%89%A9%E5%8F%8B%E5%96%84"
+    },
+    {
+      "縣市": "桃園市",
+      "網址": "https://data.tycg.gov.tw/opendata/datalist/datasetMeta/download?id=c04712a2-3dc9-41b1-9361-c1795f7cadb7&rid=c69de83f-0f95-44f9-890a-884ceb65b103"
+    },
+    {
+      "縣市": "新竹縣",
+      "網址": "https://docs.google.com/spreadsheets/d/1oXkIlRBWfjiH1Zzcb_hHbQ0oHwlx8L4viN3rS3lSPcU/edit?gid=0#gid=0"
+    },
+    {
+      "縣市": "新竹市",
+      "網址": "https://puppy.hccg.gov.tw/ch/home.jsp?id=20062&parentpath=0,4&mcustomize=onemessages_view.jsp&toolsflag=Y&dataserno=202402230001&t=PuppyOnes&mserno=202107070001"
+    },
+    {
+      "縣市": "苗栗縣",
+      "網址": "https://animal.miaoli.gov.tw/Advanced_Search.aspx?q=%E5%AF%B5%E7%89%A9%E5%8F%8B%E5%96%84"
+    },
+    {
+      "縣市": "台中市",
+      "網址": "https://www.animal.taichung.gov.tw/1521448/1521512/1521537/1521539?Page=2&PageSize=30&type=&q_serviceCategory=*10*"
+    },
+    {
+      "縣市": "台南市",
+      "網址": "https://soa.tainan.gov.tw/Api/Service/Get/693f0faf-0014-4a72-af83-922551223fb6"
+    },
+    {
+      "縣市": "高雄市",
+      "網址": "https://livestock.kcg.gov.tw/Handlers/FriendlySpace.ashx?KeyWord=&District=&IndustryList=a999c9bb-9b14-4301-bbd3-10859adaea49&AnimalList="
+    },
+    {
+      "縣市": "基隆市",
+      "網址": ""
+    },
+    {
+      "縣市": "宜蘭縣",
+      "網址": ""
+    },
+    {
+      "縣市": "彰化縣",
+      "網址": ""
+    },
+    {
+      "縣市": "南投縣",
+      "網址": ""
+    },
+    {
+      "縣市": "雲林縣",
+      "網址": ""
+    },
+    {
+      "縣市": "嘉義縣",
+      "網址": ""
+    },
+    {
+      "縣市": "嘉義市",
+      "網址": "https://data.chiayi.gov.tw/opendata/api/getResource?oid=10efc492-7ed4-4e4f-8f3e-4d337b92812b&rid=925b6280-40e3-48ff-a3db-773ba874fcc5"
+    },
+    {
+      "縣市": "屏東縣",
+      "網址": "https://www.pthg.gov.tw/plancib/News_Content.aspx?n=58095AAF9E209D72&sms=99D1E844C61E2667&s=53B1E5FAA4FA5D46"
+    },
+    {
+      "縣市": "台東縣",
+      "網址": ""
+    },
+    {
+      "縣市": "花蓮縣",
+      "網址": ""
+    },
+    {
+      "縣市": "澎湖縣",
+      "網址": ""
+    },
+    {
+      "縣市": "金門縣",
+      "網址": ""
+    },
+    {
+      "縣市": "連江縣",
+      "網址": ""
+    }
+  ]
+}

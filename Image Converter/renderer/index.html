@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>圖片轉換器</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <h2>批量圖片格式轉換器</h2>
+
+    <div id="drop-area" style="border: 2px dashed #aaa; padding: 20px; text-align: center; cursor: pointer;">
+        將圖片拖到這裡
+    </div>
+
+    <div id="preview-list" style="margin-top: 20px;"></div>
+
+    <label>輸出資料夾</label>
+    <div id="output-group">
+        <input id="outputDir" readonly />
+        <button onclick="selectFolder('output')">選擇</button>
+    </div>
+
+    <label>目標格式</label>
+    <select id="format">
+        <option value="jpg">JPG</option>
+        <option value="png">PNG</option>
+        <option value="webp">WEBP</option>
+        <option value="avif">AVIF</option>
+        <option value="tif">TIF</option>
+        <option value="heif">HEIF</option>
+        <option value="gif">GIF</option>
+        <option value="bmp">BMP</option>
+    </select>
+
+    <label>品質 (JPEG/WebP/AVIF)</label>
+    <input type="number" id="quality" value="85" min="10" max="100" />
+
+    <button onclick="startConvert()">開始轉換</button>
+
+    <div id="progress">
+        <div id="bar"></div>
+    </div>
+
+    <p id="status"></p>
+
+    <script src="renderer.js"></script>
+    <script>
+        const dropArea = document.getElementById('drop-area');
+
+        dropArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropArea.style.borderColor = '#333';
+        });
+
+        dropArea.addEventListener('dragleave', () => {
+            dropArea.style.borderColor = '#aaa';
+        });
+
+        dropArea.addEventListener('drop', (event) => {
+            event.preventDefault();
+            dropArea.style.borderColor = '#aaa';
+            handleDrop(event); // 確保 renderer.js 中有定義 handleDrop()
+        });
+    </script>
+</body>
+
+</html>
