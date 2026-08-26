@@ -1,0 +1,10 @@
+{
+  "folder_path": "C:\\Users\\samoi\\Desktop\\MR Studio exe\\Quiz",
+  "exe_name": "Quiz.exe",
+  "targets": [
+    "192.168.1.166",
+    "192.168.1.157",
+    "192.168.1.195"
+  ],
+  "port": "5000"
+}

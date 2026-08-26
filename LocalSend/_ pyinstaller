@@ -1,0 +1,2 @@
+pyinstaller -F -w --collect-all customtkinter sender.py
+pyinstaller -F -w --collect-all customtkinter receiver.py

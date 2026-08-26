@@ -77,10 +77,10 @@ def gif_to_spritesheet(gif_path, output_path, start_frame=0, end_frame=None):
 
 # 範例一：只提取 0 到 42 幀（共 43 張圖）
 gif_to_spritesheet(
-    gif_path="my_animation.gif",
-    output_path="spritesheet.png",
-    start_frame=0,
-    end_frame=41,
+    gif_path="ribbon.gif",
+    output_path="ribbon.png",
+    start_frame=3,
+    end_frame=220,
 )
 
 # 範例二：從第 10 幀開始，一直切到最後一幀
